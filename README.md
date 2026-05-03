@@ -2,7 +2,7 @@
 
 Este projeto foi desenvolvido em Python com o objetivo de simular o monitoramento de um reservatório de água.
 
-O sistema exibe mensagens no terminal com cores diferentes de acordo com o nível da água, utilizando a biblioteca colorama.
+O sistema exibe mensagens no terminal com cores diferentes de acordo com o nível do reservatório, utilizando a biblioteca colorama.
 
 ## Níveis do reservatório
 
@@ -20,7 +20,10 @@ O sistema exibe mensagens no terminal com cores diferentes de acordo com o níve
 ## Como executar
 
 1. Instale a biblioteca colorama:
-2. Execute o arquivo:
+pip install colorama
+
+2. Execute o programa:
+python nivel_agua.py
 
 ## Observação
 
